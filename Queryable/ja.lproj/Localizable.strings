@@ -1,0 +1,69 @@
+/* 
+  Localizable.strings
+  Queryable
+
+  Created by Mazzystar on 2023/03/08.
+  
+*/
+
+"Cheers" = "Cheers";
+"My love" = "My love";
+"Dark night room with a lamp" = "Dark night room with a lamp";
+"Snow outside the window" = "Snow outside the window";
+"Deep blue" = "Deep blue";
+"Cute kitten" = "Cute kitten";
+"Photos of our gathering" = "Photos of our gathering";
+"Beach, waves, sunset" = "Beach, waves, sunset";
+"In car view, car on the road" = "In car view, car on the road";
+"Screen display of traffic info" = "Screen display of traffic info";
+"Selfie in front of mirror" = "Selfie in front of mirror";
+
+"Searching..." = "検索中...";
+"Scroll down for more results" = "下にスクロールするとさらに表示されます";
+"Finding similar photos..." = "似ている写真を探しています...";
+"This photo is in iCloud.\nFor privacy, Queryable is designed to run offline. If you don't want it to have network access, you can find this photo in the album by date." = "この写真はiCloudにあります。\nプライバシー保護のため、Queryableはオフラインで動作するよう設計されています。ネットワークへのアクセスを望まない場合は、アルバムで日付から探すこともできます。";
+"This photo is stored locally." = "この写真は端末内に保存されています。";
+"Allow access to wireless data to download photo from iCloud. If you have privacy concerns, you can still use Queryable offline." = "iCloudから写真をダウンロードするには、モバイルデータ通信へのアクセスを許可してください。プライバシーが気になる場合は、これまでどおりオフラインでQueryableを使えます。";
+"After authorization is complete, please exit the app and restart it." = "許可が完了したら、アプリを終了してから再起動してください。";
+
+
+"Loading Model..." = "モデルを読み込み中...";
+"Sorry, Queryable does not support iPhone X/Xr/Xs, please request a refund." = "申し訳ありませんが、QueryableはiPhone X/Xr/Xsに対応していません。返金をリクエストしてください。";
+"Index your photos!" = "写真をインデックスしましょう！";
+"Photos must be indexed to be queryable." = "写真を検索できるようにするには、インデックスの作成が必要です。";
+"Queryable is an offline application. It runs smoothly without a network." = "Queryableはオフラインで動作するアプリです。ネットワークがなくても快適に使えます。";
+"The task is performed only once. It could take a few minutes, as it will index all your photos." = "この作業は1回だけです。すべての写真をインデックスするため、数分かかることがあります。";
+"You may need to manually update the index when you have new photos." = "新しい写真を追加したときは、手動でインデックスを更新する必要がある場合があります。";
+"Get Started" = "はじめる";
+"Update index for new photos" = "新しい写真のインデックスを更新";
+
+
+"Loading Photos..." = "写真を読み込み中...";
+"Total" = "合計";
+"Photos need to be indexed." = "枚の写真をインデックスする必要があります。";
+"* Please turn off Low Power Mode when build index." = "* インデックスの作成中は、低電力モードをオフにしてください。";
+"Index Photos" = "インデックスを作成";
+"Photos have been indexed." = "枚の写真をインデックスしました。";
+"Task runs entirely locally. Do not operate until completed." = "処理はすべて端末内で実行されます。完了するまで操作しないでください。";
+"Build Finished." = "インデックスの作成が完了しました。";
+"Start Search" = "検索を始める";
+
+
+"Swipe up to search with this photo" = "上にスワイプすると、この写真で検索できます";
+"Swipe down to remove view below" = "下にスワイプすると、下の表示を閉じます";
+"User Guide and Feedback" = "使い方とフィードバック";
+"About Queryable" = "Queryableについて";
+"Queryable is a large language model (**LLMs**) that runs entirely locally. Thanks to its powerful understanding of images and text, you can easily find a particular photo from albums using any textual description related to the content of the photo, just like finding a needle in a haystack.\n\nUnlike other apps, Queryable supports complex, long descriptions: more precise descriptions yield more reliable results.\n\nQueryable supports English, French, German, Spanish and Italian input, but English works best." = "Queryableは、端末内だけで動作する大規模言語モデル (**LLMs**) です。画像とテキストを高い精度で理解できるため、写真の内容を言葉で説明するだけで、アルバムの中から目的の写真を簡単に見つけられます。まるで干し草の山から針を見つけ出すように、探している1枚にたどり着けます。\n\n他のアプリとは違い、Queryableは複雑で長い説明文にも対応しています。説明が具体的であるほど、より確かな結果が得られます。\n\nQueryableは英語、フランス語、ドイツ語、スペイン語、イタリア語の入力に対応していますが、英語が最も適しています。";
+"Album Privacy Concerns" = "アルバムのプライバシーについて";
+"Queryable cares about your album privacy. \n\nThis is not just a promise: Queryable avoids all situations that require network connection and you can even run it smoothly under **flight mode**.\n\nYou will find that it **does not request your network permission**, and thus it is impossible to upload your album data to anywhere outside your phone.\n\nIn the latest version of Queryable, users are allowed to download iCloud photos. When the photo stored in iCloud and you click the download button, will the network request pop up. You can still refuse and run smoothly.\n\nSome specific compromises made because of offline:\n- Models are built into the app rather than downloaded online.\n- Paid instead of free + in-app purchase, the latter requires network.\n- Photos do not show location information, as this requires network.\n- The design of \"Review the App\" below.\n- ...\n\nThe creator of Queryable values privacy as much as you do." = "Queryableは、アルバムのプライバシーを大切にしています。\n\nこれは単なる約束ではありません。Queryableはネットワーク接続が必要になる場面をすべて避けており、**機内モード**でも快適に動作します。\n\nお使いになると、**ネットワークの利用許可を求めない**ことがわかります。そのため、アルバムのデータが端末の外に送信されることはありえません。\n\n最新版のQueryableでは、iCloudの写真をダウンロードできます。iCloudに保存されている写真のダウンロードボタンをタップしたときにだけ、ネットワークの許可を求める画面が表示されます。ここで許可しなくても、そのまま快適にお使いいただけます。\n\nオフラインで動作させるために、次のような割り切りをしています。\n- モデルはオンラインでダウンロードせず、アプリに内蔵しています。\n- 無料＋アプリ内課金ではなく有料アプリにしています（アプリ内課金にはネットワークが必要なため）。\n- ネットワークが必要になるため、写真に位置情報は表示しません。\n- 下の「アプリを評価する」の仕組み。\n- ...\n\nQueryableの作者も、あなたと同じようにプライバシーを大切にしています。";
+"Crashs & Feedback" = "クラッシュとフィードバック";
+"Queryable runs on the latest Core ML framework, some devices may experience crashes or abnormal search results.\n\nKnown unsupported devices include: iPhone X/Xs, as well as iPads older than the **A13** chip.\n\nIf your device is unsupported, please request a refund. We apologize for wasting your time and we are working hard to try to fix the issue.\n\nIf your device meets the requirements but still crashes, try the following:\n- Kill apps with high memory usage.\n- Turn off low power mode and try again.\n\nIf crashes still occur or if you have any suggestions, please contact me via:" = "Queryableは最新のCore MLフレームワークで動作するため、一部の端末ではクラッシュしたり、検索結果が正しく表示されなかったりすることがあります。\n\n動作しないことが確認されている端末は、iPhone X/Xs、および**A13**より前のチップを搭載したiPadです。\n\nお使いの端末が非対応の場合は、返金をリクエストしてください。お時間を無駄にしてしまい申し訳ありません。問題の解決に向けて取り組んでいます。\n\n対応端末でもクラッシュする場合は、次をお試しください。\n- メモリを多く使っているアプリを終了する。\n- 低電力モードをオフにして、もう一度試す。\n\nそれでもクラッシュする場合や、ご意見・ご要望がありましたら、次の方法でご連絡ください。";
+"Review the App" = "アプリを評価する";
+"More App by This Developer" = "開発者のその他のアプリ";
+
+
+"Dolores: Your Virtual Friend" = "Dolores: あなたのバーチャルフレンド";
+"MemeSearch: Reddit Meme Finder" = "MemeSearch: Redditのミーム検索";
+"Whisper Notes: Offline Transcription" = "Whisper Notes: オフライン文字起こし";
+"Display number of results" = "表示する結果の数";
+"Whisper Notes: Text to Speech" = "Whisper Notes: テキスト読み上げ";
